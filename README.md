@@ -6,6 +6,8 @@
 
 ## Executive Summary
 Hospital 30-day readmissions drive avoidable clinical complications and financial penalties under value-based care benchmarks (such as CMS HRRP). In this end-to-end healthcare analytics project, I engineered a relational **MySQL Star Schema** and built an interactive **3-page Power BI executive dashboard** across **101,766 hospital encounters (71,518 unique patients)** from the UCI Diabetes 130-US Hospitals dataset.
+* **Dataset Source:** [UCI Machine Learning Repository — Diabetes 130-US Hospitals (1999–2008)](https://uci.edu)
+
 
 By combining SQL data engineering with clinical domain knowledge, this analysis identifies high-risk discharge pathways, glycemic management gaps, and repeat super-utilizer cohorts to guide targeted transitional care interventions.
 
